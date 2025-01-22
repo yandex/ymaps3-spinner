@@ -1,2 +1,2 @@
-export * from './YMapButtonExample/YMapButtonExample';
+export * from './YMapSpinner/YMapSpinner';
 export * from './types';

@@ -3,14 +3,14 @@
     "name": "ymaps3-spinner",
     "description": "Yandex Maps JS API 3.0 example ymaps3-spinner",
     "types": "./dist/types/index.d.ts",
-    "main": "./dist/esm/index.js",
+    "main": "./dist/esm/index.mjs",
     "scripts": {
         "test": "jest",
         "lint": "eslint ./",
         "build": "npm run build:prod && npm run build:esm",
         "build:dev": "webpack --mode=development",
         "build:prod": "webpack --mode=production --node-env=production",
-        "build:esm": "rm -rf ./dist/esm && tsc --project tsconfig.build.json --target es2018 --module es6 --outDir dist/esm",
+        "build:esm": "ESM_BUILD=true webpack --mode=production --node-env=production",
         "examples": "ymaps3-cli example --input=example --output=dist/example",
         "watch": "webpack --watch",
         "start": "webpack serve",
@@ -26,7 +26,7 @@
         "@typescript-eslint/eslint-plugin": "6.0.0",
         "@typescript-eslint/parser": "6.0.0",
         "@yandex/ymaps3-cli": "^0.0.15",
-        "@yandex/ymaps3-types": "^0.0.27",
+        "@yandex/ymaps3-types": "1.0.15395607",
         "cross-fetch": "4.0.0",
         "css-loader": "6.8.1",
         "dotenv": "16.3.1",
@@ -38,6 +38,9 @@
         "identity-obj-proxy": "3.0.0",
         "jest": "29.6.1",
         "jsdom": "22.1.0",
+        "mini-css-extract-plugin": "^2.9.1",
+        "postcss": "^8.4.49",
+        "postcss-loader": "^8.1.1",
         "prettier": "3.0.0",
         "style-loader": "3.3.3",
         "terser-webpack-plugin": "5.3.9",
@@ -49,5 +52,8 @@
         "webpack-cli": "5.1.4",
         "webpack-dev-server": "4.15.1"
     },
-    "license": "Apache-2"
+    "license": "Apache-2",
+    "dependencies": {
+        "spin.js": "^4.1.2"
+    }
 }

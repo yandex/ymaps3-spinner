@@ -13,6 +13,10 @@ body,
     background-color: #f5f5f5;
 }
 
+:root {
+    --slider-color-track: #313133;
+}
+
 .content {
     width: 1024px;
     margin: 0 auto;
@@ -23,4 +27,348 @@ body,
     padding: 10px 0;
     color: #999;
     text-align: right;
+}
+
+.container {
+    width: 240px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.sliders {
+    padding: 8px 0;
+}
+
+.slider-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+}
+
+hr {
+    margin: 4px 16px;
+    border-top: 1px solid #5c5e6624;
+}
+
+.animations {
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-row-gap: 12px;
+}
+
+.animations-option {
+    display: flex;
+    align-items: center;
+}
+
+.direction-picker {
+    display: flex;
+    margin: 16px;
+}
+
+.filter-button {
+    height: 32px;
+    width: 32px;
+    background-image: url('./filter.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.close-button {
+    height: 32px;
+    width: 32px;
+    background-image: url('./close.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.settings-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 16px 16px 4px 16px;
+}
+
+.custom-button {
+    border: unset;
+    background-color: #fff;
+}
+
+.settings-header-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.color-settings {
+    position: absolute;
+    background-color: #fff;
+    right: 280px;
+    min-width: 200px;
+    max-width: 200px;
+    border-radius: 8px;
+    padding: 4px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 6px 0 #0003;
+}
+
+.setting-block {
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.shadow-preview {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    border-radius: 4px;
+    border: 1px solid #5c5e6624;
+    box-sizing: border-box;
+    background-image: url('./transparent.svg');
+    position: relative; /* Positioning context for the pseudo-element */
+}
+
+.shadow-preview::before {
+    content: '';
+    position: absolute;
+    bottom: 0; /* Align to the bottom */
+    left: 0; /* Align to the left */
+    height: 25px; /* Full height */
+    background: transparent; /* Ensure background is transparent */
+    border-left: 2px solid black; /* Create the left border */
+    transform: rotate(45deg); /* Rotate to create a diagonal line */
+    transform-origin: bottom left; /* Set the origin for rotation */
+}
+
+.shadow-popup {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 12px;
+    padding: 12px;
+    background-color: #fff;
+    box-shadow: 0 2px 6px 0 #0003;
+    z-index: 1;
+    border-radius: 16px;
+}
+
+.mb-4 {
+    margin-bottom: 4px;
+}
+
+.mb-12 {
+    margin-bottom: 12px;
+}
+
+.percent-wrapper {
+    display: inline-flex; /* Align input and suffix in a row */
+    align-items: center; /* Center vertically */
+    min-width: 56px;
+}
+
+.color-preview {
+    background-image: url('./transparent.svg');
+    background-repeat: no-repeat;
+    height: 20px;
+    width: 20px;
+    background: linear-gradient(to top right, black 50%, transparent 50%);
+}
+
+.color-input {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%;
+    border: unset;
+    background-color: #f5f6f6;
+    margin-right: 2px;
+    box-sizing: border-box;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    height: 32px;
+}
+
+.shadow-wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+#percent-input {
+    background-color: #f5f6f6;
+    border: unset;
+    width: 56px;
+    height: 32px;
+    box-sizing: border-box;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    padding-left: 5px;
+}
+
+#percent-input::-webkit-outer-spin-button,
+#percent-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type='color'] {
+    -webkit-appearance: none;
+    border: 1px solid #5c5e6624;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    margin-right: 8px;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+input[type='color']::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+input[type='color']::-webkit-color-swatch {
+    border: none;
+}
+
+/* Include the CSS styles here */
+.input-container {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f5f6f6;
+    border-radius: 8px;
+}
+
+.shadow-setting-input {
+    height: 32px;
+    border: unset;
+    width: 176px;
+    padding: 8px;
+    box-sizing: border-box;
+    background-color: transparent;
+}
+
+.shadow-setting-input::-webkit-outer-spin-button,
+.shadow-setting-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.suffix {
+    margin-left: -30px;
+    padding: 0 8px;
+    color: #666;
+}
+
+@media (min-width: 400px) {
+    .filter-button {
+        display: none; /* Hides the element */
+    }
+    .settings-header {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .container {
+        position: absolute;
+        top: 0;
+        right: 0;
+        background-color: #fff;
+        width: 100vw;
+        max-height: 100vh;
+        overflow-y: auto;
+    }
+
+    .color-settings {
+        display: none;
+    }
+}
+
+input[type='range'] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 136px;
+    cursor: pointer;
+    outline: none;
+    height: 2px;
+    background: linear-gradient(to right, #122db2 100%, #f5f6f7 0%);
+}
+
+input[type='range']::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    border: 2px solid #122db2;
+    cursor: pointer;
+}
+
+input[type='radio'] {
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    margin: 0 8px 0 0;
+    border: 2px solid #e8e8e9;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+}
+
+input[type='radio']:checked {
+    border: 5px solid #122db2;
+}
+
+/* Create the inner dot */
+input[type='radio']:checked::before {
+    content: '';
+    display: block;
+    width: 6px;
+    height: 6px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+input[type='checkbox'] {
+    appearance: none; /* Remove default styling */
+    height: 16px; /* Height of the checkbox */
+    width: 16px; /* Width of the checkbox */
+    margin: 0 8px 0 0; /* Margin */
+    border: 2px solid #e8e8e9; /* Default border */
+    border-radius: 3px; /* Optional: Slightly rounded corners */
+    cursor: pointer; /* Show pointer cursor on hover */
+    position: relative; /* Position for the inner checkmark */
+    background-color: transparent; /* Default background */
+}
+
+/* Style when checked */
+input[type='checkbox']:checked {
+    background-color: #122db2;
+    border: 2px solid #122db2;
+}
+
+/* Create a checkmark */
+input[type='checkbox']:checked::after {
+    content: ''; /* Required for pseudo-elements */
+    display: block; /* Make it a block element */
+    width: 4px; /* Width of the checkmark */
+    height: 6px; /* Height of the checkmark */
+    border: solid white; /* Checkmark color */
+    border-width: 0 2px 2px 0; /* Create a checkmark shape */
+    position: absolute; /* Position it absolutely */
+    top: 2px;
+    left: 3px;
+    transform: rotate(45deg);
+    z-index: 1;
 }
