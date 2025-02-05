@@ -1,4 +1,4 @@
-import type {YMapLocationRequest, LngLatBounds} from '@yandex/ymaps3-types';
+import type {YMapLocationRequest} from '@yandex/ymaps3-types';
 
 // Load the spinner package based on the current environment
 ymaps3.import.loaders.unshift(async (pkg) => {
@@ -16,15 +16,11 @@ ymaps3.import.loaders.unshift(async (pkg) => {
     return window['@yandex/ymaps3-spinner']; // Return the loaded spinner
 });
 
-// Define the geographical bounds for the map location
-const BOUNDS: LngLatBounds = [
-    [54.58311, 25.9985], // Southwest corner
-    [56.30248, 24.47889] // Northeast corner
-];
-
 // Export the location request object with defined bounds
-export const LOCATION: YMapLocationRequest = {bounds: BOUNDS};
-
+export const LOCATION: YMapLocationRequest = {
+    center: [37.629, 55.7521],
+    zoom: 13
+};
 export type SliderKey = 'lines' | 'length' | 'width' | 'radius' | 'corners' | 'speed';
 interface SliderProperties {
     name: string; // The name of the slider
