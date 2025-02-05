@@ -21,7 +21,7 @@ async function main() {
     // Reactify the ymaps3 library to use with React
     const reactify = ymaps3React.reactify.bindTo(React, ReactDOM);
     const {YMap, YMapDefaultSchemeLayer, YMapDefaultFeaturesLayer, YMapControls, YMapControl} = reactify.module(ymaps3);
-    const {YMapSpinner} = reactify.module(await ymaps3.import('ymaps3-spinner'));
+    const {YMapSpinner} = reactify.module(await ymaps3.import('@yandex/ymaps3-spinner'));
 
     // Render the main App component
     ReactDOM.render(
@@ -143,7 +143,7 @@ async function main() {
 
         const shadow = useMemo(() => {
             return getBoxShadowString(boxShadowOptions);
-        }, [boxShadowOptions])
+        }, [boxShadowOptions]);
 
         // Handle window resize events to manage container visibility
         useEffect(() => {

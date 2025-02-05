@@ -21,7 +21,7 @@ async function main() {
     // Bind Yandex components to Vue
     const vuefy = ymaps3Vue.vuefy.bindTo(Vue);
     const {YMap, YMapDefaultSchemeLayer, YMapDefaultFeaturesLayer, YMapControls, YMapControl} = vuefy.module(ymaps3);
-    const {YMapSpinner} = vuefy.module(await ymaps3.import('ymaps3-spinner'));
+    const {YMapSpinner} = vuefy.module(await ymaps3.import('@yandex/ymaps3-spinner'));
 
     // Create a Vue application
     const app = Vue.createApp({
@@ -149,12 +149,12 @@ async function main() {
             };
 
             const handleShadowColorInput = (event: InputEvent) => {
-                const element = event.target  as HTMLInputElement;
+                const element = event.target as HTMLInputElement;
                 boxShadowOptions.value.color = element.value;
             };
 
             const handleShadowSetting = (event: InputEvent) => {
-                const element = event.target  as HTMLInputElement;
+                const element = event.target as HTMLInputElement;
                 boxShadowOptions.value[element.name as 'opacity' | 'blur' | 'x' | 'y'] = element.value;
             };
 

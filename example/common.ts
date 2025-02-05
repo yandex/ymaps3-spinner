@@ -2,8 +2,8 @@ import type {YMapLocationRequest, LngLatBounds} from '@yandex/ymaps3-types';
 
 // Load the spinner package based on the current environment
 ymaps3.import.loaders.unshift(async (pkg) => {
-    // Only proceed if the package is 'ymaps3-spinner'
-    if (!pkg.startsWith('ymaps3-spinner')) {
+    // Only proceed if the package is '@yandex/ymaps3-spinner'
+    if (!pkg.startsWith('@yandex/ymaps3-spinner')) {
         return;
     }
 
@@ -13,7 +13,7 @@ ymaps3.import.loaders.unshift(async (pkg) => {
         : `https://unpkg.com/${pkg}/dist/index.js`; // Production
 
     await ymaps3.import.script(scriptUrl);
-    return window['ymaps3-spinner']; // Return the loaded spinner
+    return window['@yandex/ymaps3-spinner']; // Return the loaded spinner
 });
 
 // Define the geographical bounds for the map location
