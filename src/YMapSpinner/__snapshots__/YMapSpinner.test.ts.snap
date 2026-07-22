@@ -3,50 +3,50 @@
 exports[`YMapSpinner Component should make map and spinner with default properties 1`] = `
 {
   "attributes": {
-    "class": "ymaps3x0--map-container",
+    "class": "ymaps3--map-container",
   },
   "children": [
     {
       "attributes": {
-        "class": "ymaps3x0--map",
+        "class": "ymaps3--map",
         "style": "width: 643px; height: 856px;",
       },
       "children": [
         {
           "attributes": {
-            "class": "ymaps3x0--main-engine-container",
+            "class": "ymaps3--main-engine-container",
           },
           "children": [
             {
               "attributes": {},
-              "nodeName": "ymaps",
+              "nodeName": "ymaps3",
             },
           ],
-          "nodeName": "ymaps",
+          "nodeName": "ymaps3",
         },
         {
           "attributes": {
-            "class": "ymaps3x0--top-engine-container",
+            "class": "ymaps3--top-engine-container",
           },
           "children": [
             {
               "attributes": {},
-              "nodeName": "ymaps",
+              "nodeName": "ymaps3",
             },
           ],
-          "nodeName": "ymaps",
+          "nodeName": "ymaps3",
         },
       ],
-      "nodeName": "ymaps",
+      "nodeName": "ymaps3",
     },
     {
       "attributes": {
-        "class": "ymaps3x0--controls ymaps3x0--controls_center ymaps3x0--controls_left ymaps3x0--controls_vertical",
+        "class": "ymaps3--controls ymaps3--controls_center ymaps3--controls_left ymaps3--controls_vertical",
       },
       "children": [
         {
           "attributes": {
-            "class": "ymaps3x0--control ymaps3x0--control__background",
+            "class": "ymaps3--control ymaps3--control__background",
           },
           "children": [
             {
@@ -237,31 +237,31 @@ exports[`YMapSpinner Component should make map and spinner with default properti
               "nodeName": "div",
             },
           ],
-          "nodeName": "ymaps",
+          "nodeName": "ymaps3",
         },
       ],
-      "nodeName": "ymaps",
+      "nodeName": "ymaps3",
     },
     {
       "attributes": {
-        "class": "ymaps3x0--map-copyrights ymaps3x0--map-copyrights_bottom ymaps3x0--map-copyrights_right",
+        "class": "ymaps3--map-copyrights ymaps3--map-copyrights_bottom ymaps3--map-copyrights_right",
       },
       "children": [
         {
           "attributes": {
-            "class": "ymaps3x0--map-copyrights__container",
+            "class": "ymaps3--map-copyrights__container",
           },
           "children": [
             {
               "attributes": {
-                "class": "ymaps3x0--map-copyrights__text",
+                "class": "ymaps3--map-copyrights__text",
                 "title": "",
               },
-              "nodeName": "ymaps",
+              "nodeName": "ymaps3",
             },
             {
               "attributes": {
-                "class": "ymaps3x0--map-copyrights__user-agreements",
+                "class": "ymaps3--map-copyrights__user-agreements",
                 "href": "https://yandex.com/legal/maps_termsofuse/?lang=en_US",
                 "target": "_blank",
               },
@@ -271,26 +271,26 @@ exports[`YMapSpinner Component should make map and spinner with default properti
               "nodeName": "a",
             },
           ],
-          "nodeName": "ymaps",
+          "nodeName": "ymaps3",
         },
         {
           "attributes": {
-            "class": "ymaps3x0--map-copyrights__logo ymaps3x0--icon-logo-en-black",
-            "style": "width: 46px; height: 20px;",
+            "class": "ymaps3--map-copyrights__logo ymaps3--icon-logo-en-black",
+            "href": "https://yandex.ru/maps/?from=api-maps&utm_source=jsapi&ll=0%2C0&origin=jsapi_3&z=21&l=map",
           },
-          "nodeName": "ymaps",
+          "nodeName": "a",
         },
         {
           "attributes": {
-            "class": "ymaps3x0--map-copyrights__scale",
+            "class": "ymaps3--map-copyrights__scale",
             "style": "bottom: 36px;",
           },
-          "nodeName": "ymaps",
+          "nodeName": "ymaps3",
         },
       ],
-      "nodeName": "ymaps",
+      "nodeName": "ymaps3",
     },
   ],
-  "nodeName": "ymaps",
+  "nodeName": "ymaps3",
 }
 `;
