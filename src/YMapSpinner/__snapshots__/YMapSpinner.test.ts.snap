@@ -1,0 +1,296 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`YMapSpinner Component should make map and spinner with default properties 1`] = `
+{
+  "attributes": {
+    "class": "ymaps3--map-container",
+  },
+  "children": [
+    {
+      "attributes": {
+        "class": "ymaps3--map",
+        "style": "width: 643px; height: 856px;",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--main-engine-container",
+          },
+          "children": [
+            {
+              "attributes": {},
+              "nodeName": "ymaps3",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--top-engine-container",
+          },
+          "children": [
+            {
+              "attributes": {},
+              "nodeName": "ymaps3",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+    {
+      "attributes": {
+        "class": "ymaps3--controls ymaps3--controls_center ymaps3--controls_left ymaps3--controls_vertical",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--control ymaps3--control__background",
+          },
+          "children": [
+            {
+              "attributes": {
+                "class": "ymaps3-spinner-container",
+                "style": "height: 44px; width: 44px;",
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "class": "spinner",
+                    "role": "progressbar",
+                    "style": "position: absolute; width: 0px; z-index: 9; left: 50%; top: 50%; transform: scale(1);",
+                  },
+                  "children": [
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(0deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -1s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(30deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.9166666666666666s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(60deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.8333333333333334s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(90deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.75s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(120deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.6666666666666667s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(150deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.5833333333333333s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(180deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.5s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(210deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.41666666666666663s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(240deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.33333333333333337s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(270deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.25s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(300deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.16666666666666663s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                    {
+                      "attributes": {
+                        "style": "position: absolute; top: -2.5px; width: 12px; height: 5px; background: transparent; border-radius: 2.5px; transform-origin: left; transform: rotate(330deg) translateX(10px);",
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "style": "width: 100%; height: 100%; background: rgb(0, 0, 0); border-radius: 2.5px; box-shadow: 0 0 1px transparent; animation: 1s linear -0.08333333333333337s infinite spinner-line-fade-default;",
+                          },
+                          "nodeName": "div",
+                        },
+                      ],
+                      "nodeName": "div",
+                    },
+                  ],
+                  "nodeName": "div",
+                },
+              ],
+              "nodeName": "div",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+    {
+      "attributes": {
+        "class": "ymaps3--map-copyrights ymaps3--map-copyrights_bottom ymaps3--map-copyrights_right",
+      },
+      "children": [
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__container",
+          },
+          "children": [
+            {
+              "attributes": {
+                "class": "ymaps3--map-copyrights__text",
+                "title": "",
+              },
+              "nodeName": "ymaps3",
+            },
+            {
+              "attributes": {
+                "class": "ymaps3--map-copyrights__user-agreements",
+                "href": "https://yandex.com/legal/maps_termsofuse/?lang=en_US",
+                "target": "_blank",
+              },
+              "children": [
+                "User Agreement",
+              ],
+              "nodeName": "a",
+            },
+          ],
+          "nodeName": "ymaps3",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__logo ymaps3--icon-logo-en-black",
+            "href": "https://yandex.ru/maps/?from=api-maps&utm_source=jsapi&ll=0%2C0&origin=jsapi_3&z=21&l=map",
+          },
+          "nodeName": "a",
+        },
+        {
+          "attributes": {
+            "class": "ymaps3--map-copyrights__scale",
+            "style": "bottom: 36px;",
+          },
+          "nodeName": "ymaps3",
+        },
+      ],
+      "nodeName": "ymaps3",
+    },
+  ],
+  "nodeName": "ymaps3",
+}
+`;
