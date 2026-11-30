@@ -5,7 +5,7 @@
 Yandex JS API package
 
 [![npm version](https://badge.fury.io/js/@yandex%2Fymaps3-spinner.svg)](https://badge.fury.io/js/@yandex%2Fymaps3-spinner)
-[![npm](https://img.shields.io/npm/dm/%40yandex%2Fymaps3-spinner)](https://www.npmjs.com/package/ymaps3-spinner)
+[![npm](https://img.shields.io/npm/dm/%40yandex%2Fymaps3-spinner)](https://www.npmjs.com/package/@yandex/ymaps3-spinner)
 
 ## How use
 
@@ -25,7 +25,7 @@ You also need to import css styles into your project:
 
 ```css
 /* index.css */
-@import '@yandex/ymaps3-minimap/dist/esm/index.css';
+@import '@yandex/ymaps3-spinner/dist/esm/index.css';
 ```
 
 ```js

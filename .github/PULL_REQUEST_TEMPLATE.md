@@ -11,4 +11,4 @@ Here's a checklist you might find useful.
 
 -->
 
-Fixes #
+<!-- Link any related issue, for example: Fixes #123 -->

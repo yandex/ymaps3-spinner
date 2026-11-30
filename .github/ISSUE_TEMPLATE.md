@@ -1,9 +1,9 @@
 <!-- BUGS: Please use this template -->
 <!-- QUESTIONS: This is not a general support forum! Ask Qs at http://stackoverflow.com/questions/tagged/ymaps3-spinner -->
 
-**ymaps3-spinner Version:**  xxxxx
+**@yandex/ymaps3-spinner version:**
 
-**Browser:**  <!-- Chrome/IE/Safary/FF -->
+**Browser:**  <!-- Chrome, Safari, Firefox, or Edge -->
 **OS:**  <!-- Windows/Mac/Linux -->
 **Is React App:**  <!-- True/False -->
 

@@ -1,73 +1,47 @@
 # Contributing
 
-> To get started in the `.env` file, you need to declare `APIKEY` https://yandex.ru/dev/maps/jsapi/doc/3.0/quickstart.html#get-api-key:
-
-To get started:
+Use Node.js 24 and install dependencies from the lockfile.
 
 ```sh
 nvm use
+npm ci
+```
+
+Get a Maps JS API key at [Developer Dashboard](https://developer.tech.yandex.ru/).
+Set `APIKEY` and `REFERRER` in your local `.env` file. Use a referrer allowed
+for your key, such as `http://ymaps3.localhost/`.
+
+```sh
 npm start
-```
-
-or so if you didn't create the `.env` file
-
-```sh
-APIKEY=%APIKEY% npm start
-```
-
-To check with linter:
-
-```sh
 npm run lint
-```
-
-For the final build:
-
-```sh
 npm run build
+npm test
+npm pack --dry-run
 ```
 
+The shared webpack configuration requires `APIKEY` to build. The integration
+test uses both values to load the Maps JS API, mount the spinner on a map and
+compare the DOM snapshot.
 
-## Development loader
+## GitHub Actions
 
-For development, you shold load from `dist`:
+The `build` job runs on pull requests targeting `main` and pushes to `main`.
+It installs dependencies, lints, builds, runs the integration test and inspects
+the npm package. Configure `APIKEY` and `REFERRER` as repository secrets. Fork
+pull requests do not receive these secrets.
 
-```js
-ymaps3.import.loaders.unshift(async (pkg) => {
-    if (!pkg.startsWith('ymaps3-spinner')) return;
+The release workflow uses [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/).
+Configure GitHub Actions as the trusted publisher for `@yandex/ymaps3-spinner`
+using the organization `yandex`, repository `ymaps3-spinner` and workflow
+filename `release.yml`. Leave the environment field empty.
 
-    // Load script from dev server
-    await ymaps3.import.script(`./dist/index.js`);
+## Release a version
 
-    return window['ymaps3-spinner'];
-});
-```
+Run `npm run bump` from a clean, up-to-date `main` in
+`yandex/ymaps3-spinner`. It increments the patch version, commits the npm
+manifests and pushes `main` and the new version tag atomically.
 
-
-## GitHub actions
-
-After you create a new tag, or just push changes to the server, ci will be launched
-
-```sh
-npm version prerelease --preid=beta --no-git-tag-version
-git add --all
-git commit -m "New version"
-git tag 0.0.1-beta.2
-git push --tags origin HEAD:main
-```
-
-or run
-
-```sh
-npm run bump
-```
-
-CI described here
-
-- `.github/workflows/release.yml` - triggered when a new tag is created
-- `.github/workflows/tests.yml` - triggers on any push to the main branch
-
-For it to work, you need to declare two secrets in the GitHub Action:
-
-- `APIKEY` - To run autotests on the JS API https://yandex.ru/dev/maps/jsapi/doc/3.0/quickstart.html#get-api-key
-- `NPM_TOKEN` - To publish your package to npm
+Release tags match `package.json` without a `v` prefix. When running the
+workflow manually, select that tag. The workflow checks that the tagged commit
+belongs to the history of `main`, runs the checks and publishes to `latest`
+for a stable version or `next` for a prerelease.
